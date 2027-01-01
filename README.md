@@ -5,7 +5,7 @@ A lightweight, highly customizable Minecraft Fabric mod that displays real-time 
 [![Build](https://img.shields.io/github/actions/workflow/status/HoneyBerries/FPSDisplay/.github/workflows/build.yml?branch=dev&label=build&logo=github)](https://github.com/HoneyBerries/FPSDisplay/actions)
 [![Release](https://img.shields.io/github/v/release/HoneyBerries/FPSDisplay?color=brightgreen&logo=github)](https://github.com/HoneyBerries/FPSDisplay/releases)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
-[![Minecraft](https://img.shields.io/badge/Minecraft-26.3-green.svg)](https://www.minecraft.net/)
+[![Minecraft](https://img.shields.io/badge/Minecraft-26.4.1-green.svg)](https://www.minecraft.net/)
 [![Fabric](https://img.shields.io/badge/Loader-Fabric-orange.svg)](https://fabricmc.net/)
 
 ## 📖 Table of Contents
@@ -43,19 +43,19 @@ A lightweight, highly customizable Minecraft Fabric mod that displays real-time 
 ## 📦 Installation
 
 ### Requirements
-- **Minecraft**: 26.3 (exact version)
+- **Minecraft**: 26.4.1 (exact version)
 - **Fabric Loader**: 0.19.2 or newer
 - **Java**: 25 or newer
-- **Fabric API**: 0.165.0+ for Minecraft 26.3
-- **YACL3 (Yet Another Config Lib)**: 3.9.7+26.3-fabric or newer (required for configuration GUI)
+- **Fabric API**: 0.170.1+ for Minecraft 26.4.1
+- **YACL3 (Yet Another Config Lib)**: 3.9.12+26.4-fabric or newer (required for configuration GUI)
 - **ModMenu**: 21.0.0 or newer (required for config access)
 
 ### Quick Installation Steps
-1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 26.3
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft 26.4.1
 2. Download the following mods from [Modrinth](https://modrinth.com):
-   - [Fabric API](https://modrinth.com/mod/fabric-api/versions?g=26.3)
-   - [YACL3](https://modrinth.com/mod/yacl/versions?g=26.3)
-   - [ModMenu](https://modrinth.com/mod/modmenu/versions?g=26.3)
+   - [Fabric API](https://modrinth.com/mod/fabric-api/versions?g=26.4.1)
+   - [YACL3](https://modrinth.com/mod/yacl/versions?g=26.4.1)
+   - [ModMenu](https://modrinth.com/mod/modmenu/versions?g=26.4.1)
 3. Place all downloaded `.jar` files in your `.minecraft/mods` folder
 4. Download the [latest FPS Display release](https://github.com/HoneyBerries/FPSDisplay/releases/latest) and place in your `mods` folder
 5. Launch Minecraft
